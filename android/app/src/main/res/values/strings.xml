@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Light Potion</string>
+    <string name="connection_channel_name">Potion link</string>
+    <string name="connection_notification_title">Light Potion</string>
+    <string name="connection_notification_text">Keeping the potion connected</string>
+</resources>

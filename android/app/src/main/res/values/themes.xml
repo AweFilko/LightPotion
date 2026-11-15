@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark base so there is no white flash before Compose draws. -->
+    <style name="Theme.LightPotion" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0F0C17</item>
+        <item name="android:statusBarColor">#0F0C17</item>
+        <item name="android:navigationBarColor">#0F0C17</item>
+    </style>
+</resources>
