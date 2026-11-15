@@ -35,3 +35,32 @@ Light Potion is a concept in development and is not for sale.
 - ESP32-C3, Bluetooth Low Energy, WS2812 LEDs
 - Kotlin for the Android app
 - PlatformIO for the firmware
+
+## Repository layout
+
+```
+firmware/   ESP32-C3 firmware (PlatformIO, Arduino framework)
+android/    Companion app (Kotlin, Jetpack Compose)
+```
+
+## Building
+
+**Firmware** - needs [PlatformIO](https://platformio.org):
+
+```sh
+cd firmware
+pio run              # build
+pio run -t upload    # flash the board
+pio device monitor   # serial log at 115200 baud
+```
+
+**Android app** - needs an Android SDK (set `sdk.dir` in
+`android/local.properties`) and JDK 17+:
+
+```sh
+cd android
+./gradlew assembleDebug            # APK in app/build/outputs/apk/debug/
+./gradlew testDebugUnitTest        # category mapping unit tests
+```
+
+Manual test checklists live in `firmware/TESTING.md` and `android/TESTING.md`.
